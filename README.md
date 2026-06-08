@@ -135,7 +135,7 @@ Clozzr is built from the ground up for the Canadian regulatory environment:
 
 ## Why this exists
 
-I'm a software engineering student who spent time in financial services at BMO. Watching how mortgage brokers actually work — the spreadsheets, the email chains, the missed deadlines — made it obvious that the problem wasn't a lack of software, it was software that wasn't built for how Canadian mortgage deals actually flow.
+I'm a software engineering student who spent time watching how mortgage brokers actually work — the spreadsheets, the email chains, the missed deadlines — made it obvious that the problem wasn't a lack of software, it was software that wasn't built for how Canadian mortgage deals actually flow.
 
 Clozzr is being built in the open as a real product, not a course project. If you're a mortgage broker and this resonates, I'd like to talk.
 
